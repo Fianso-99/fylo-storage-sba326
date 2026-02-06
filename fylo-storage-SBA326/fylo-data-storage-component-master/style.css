@@ -1,0 +1,57 @@
+body {
+  background: linear-gradient(to bottom, #0c122c, #1d2c67);
+}
+
+
+.bg-card-left {
+  background-color: #1d2c67;
+  border-radius: 12px 80px 12px 12px;
+}
+
+.bg-card-right {
+  background-color: #1d2c67;
+  border-radius: 12px;
+}
+
+.icon-box {
+  background-color: #0c122c;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+
+.progress {
+  background-color: #0c122c;
+}
+
+.progress-custom {
+  background: linear-gradient(to right, #ffa399, #ff4d97);
+  border-radius: 10px;
+}
+
+
+.storage-left-box {
+  position: absolute;
+  top: -40px;
+  right: 30px;
+  background: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+}
+@media (max-width: 768px) {
+  .storage-left-box {
+    top: auto;
+    bottom: -40px;
+    right: 50%;
+    transform: translateX(50%);
+  }
+}
+.used-storage {
+  color: white;
+  font-weight: 700;
+}
+.storage-text {
+  color: hsl(243, 100%, 93%); 
+  font-size: 0.95rem;
+  
+}
